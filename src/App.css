@@ -1,0 +1,280 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-nav {
+  background-color: #1e293b;
+  color: #f8fafc;
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.top-nav__brand {
+  font-size: 18px;
+  font-weight: 700;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+.top-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #475569;
+  background-color: transparent;
+  color: #e2e8f0;
+  font-size: 14px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-pill:hover {
+  background-color: #334155;
+}
+
+.nav-pill--active {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.page-title {
+  font-size: 26px;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.page-subtitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+.home-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.home-btn {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.home-btn:hover {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.section-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.info-box {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.info-box h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+.info-box p {
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-dark {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.btn-increment {
+  background-color: #00a844;
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+.btn-decrement {
+  background-color: #ff3838;
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+.btn-reset {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background-color: transparent;
+  color: #475569;
+  font-weight: 600;
+}
+
+.btn-reset:hover {
+  background-color: #f1f5f9;
+}
+
+.counter-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 4px;
+}
+
+.counter-label {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.password-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.text-input {
+  width: 100%;
+  max-width: 280px;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.status-msg {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.status-msg--ok {
+  color: #15803d;
+}
+
+.status-msg--error {
+  color: #dc2626;
+}
+
+.team-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.team-btn {
+  width: 220px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.team-btn:hover {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+}
+
+.players-table {
+  width: 100%;
+  max-width: 480px;
+  margin: 18px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.players-table th,
+.players-table td {
+  border: 1px solid #cbd5e1;
+  padding: 11px 14px;
+  text-align: center;
+}
+
+.players-table th {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.players-table tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.back-home-wrap {
+  margin-top: 24px;
+}
